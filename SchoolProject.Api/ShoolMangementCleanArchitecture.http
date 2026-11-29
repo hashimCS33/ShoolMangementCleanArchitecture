@@ -1,0 +1,6 @@
+@ShoolMangementCleanArchitecture_HostAddress = http://localhost:5097
+
+GET {{ShoolMangementCleanArchitecture_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

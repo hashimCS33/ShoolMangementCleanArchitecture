@@ -1,0 +1,11 @@
+C:\D_Backup\tests backend\ShoolMangementCleanArchitecture\SchoolProject.Core\bin\Debug\net10.0\SchoolProject.Core.deps.json
+C:\D_Backup\tests backend\ShoolMangementCleanArchitecture\SchoolProject.Core\bin\Debug\net10.0\SchoolProject.Core.dll
+C:\D_Backup\tests backend\ShoolMangementCleanArchitecture\SchoolProject.Core\bin\Debug\net10.0\SchoolProject.Core.pdb
+C:\D_Backup\tests backend\ShoolMangementCleanArchitecture\SchoolProject.Core\obj\Debug\net10.0\SchoolProject.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\D_Backup\tests backend\ShoolMangementCleanArchitecture\SchoolProject.Core\obj\Debug\net10.0\SchoolProject.Core.AssemblyInfoInputs.cache
+C:\D_Backup\tests backend\ShoolMangementCleanArchitecture\SchoolProject.Core\obj\Debug\net10.0\SchoolProject.Core.AssemblyInfo.cs
+C:\D_Backup\tests backend\ShoolMangementCleanArchitecture\SchoolProject.Core\obj\Debug\net10.0\SchoolProject.Core.csproj.CoreCompileInputs.cache
+C:\D_Backup\tests backend\ShoolMangementCleanArchitecture\SchoolProject.Core\obj\Debug\net10.0\SchoolProject.Core.dll
+C:\D_Backup\tests backend\ShoolMangementCleanArchitecture\SchoolProject.Core\obj\Debug\net10.0\refint\SchoolProject.Core.dll
+C:\D_Backup\tests backend\ShoolMangementCleanArchitecture\SchoolProject.Core\obj\Debug\net10.0\SchoolProject.Core.pdb
+C:\D_Backup\tests backend\ShoolMangementCleanArchitecture\SchoolProject.Core\obj\Debug\net10.0\ref\SchoolProject.Core.dll

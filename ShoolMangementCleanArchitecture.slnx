@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="SchoolProject.Api/ShoolMangementCleanArchitecture.csproj" />
+  <Project Path="SchoolProject.Core/SchoolProject.Core.csproj" />
+  <Project Path="SchoolProject.infrusturcture/SchoolProject.infrusturcture.csproj" />
+  <Project Path="SchoolProject.Service/SchoolProject.Service.csproj" />
+  <Project Path="ShoolProject.Data/ShoolProject.Data.csproj" />
+</Solution>
