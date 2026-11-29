@@ -9,3 +9,10 @@ C:\D_Backup\tests backend\ShoolMangementCleanArchitecture\SchoolProject.Service\
 C:\D_Backup\tests backend\ShoolMangementCleanArchitecture\SchoolProject.Service\obj\Debug\net10.0\refint\SchoolProject.Service.dll
 C:\D_Backup\tests backend\ShoolMangementCleanArchitecture\SchoolProject.Service\obj\Debug\net10.0\SchoolProject.Service.pdb
 C:\D_Backup\tests backend\ShoolMangementCleanArchitecture\SchoolProject.Service\obj\Debug\net10.0\ref\SchoolProject.Service.dll
+C:\D_Backup\tests backend\ShoolMangementCleanArchitecture\SchoolProject.Service\bin\Debug\net10.0\SchoolProject.infrusturcture.dll
+C:\D_Backup\tests backend\ShoolMangementCleanArchitecture\SchoolProject.Service\bin\Debug\net10.0\ShoolProject.Data.dll
+C:\D_Backup\tests backend\ShoolMangementCleanArchitecture\SchoolProject.Service\bin\Debug\net10.0\SchoolProject.infrusturcture.pdb
+C:\D_Backup\tests backend\ShoolMangementCleanArchitecture\SchoolProject.Service\bin\Debug\net10.0\ShoolProject.Data.pdb
+C:\D_Backup\tests backend\ShoolMangementCleanArchitecture\SchoolProject.Service\obj\Debug\net10.0\SchoolProject.Service.csproj.AssemblyReference.cache
+C:\D_Backup\tests backend\ShoolMangementCleanArchitecture\SchoolProject.Service\obj\Debug\net10.0\SchoolProject.Service.sourcelink.json
+C:\D_Backup\tests backend\ShoolMangementCleanArchitecture\SchoolProject.Service\obj\Debug\net10.0\SchoolPr.DAAA73F9.Up2Date

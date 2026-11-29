@@ -1562,6 +1562,19 @@
           "bin/placeholder/SchoolProject.infrusturcture.dll": {}
         }
       },
+      "SchoolProject.Service/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "dependencies": {
+          "SchoolProject.infrusturcture": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/SchoolProject.Service.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/SchoolProject.Service.dll": {}
+        }
+      },
       "ShoolProject.Data/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v10.0",
@@ -4171,6 +4184,11 @@
       "path": "../SchoolProject.infrusturcture/SchoolProject.infrusturcture.csproj",
       "msbuildProject": "../SchoolProject.infrusturcture/SchoolProject.infrusturcture.csproj"
     },
+    "SchoolProject.Service/1.0.0": {
+      "type": "project",
+      "path": "../SchoolProject.Service/SchoolProject.Service.csproj",
+      "msbuildProject": "../SchoolProject.Service/SchoolProject.Service.csproj"
+    },
     "ShoolProject.Data/1.0.0": {
       "type": "project",
       "path": "../ShoolProject.Data/ShoolProject.Data.csproj",
@@ -4181,6 +4199,7 @@
     "net10.0": [
       "Microsoft.EntityFrameworkCore.Design >= 10.0.0",
       "Microsoft.OpenApi >= 3.11.0",
+      "SchoolProject.Service >= 1.0.0",
       "SchoolProject.infrusturcture >= 1.0.0",
       "Swashbuckle.AspNetCore >= 11.0.1",
       "System.Security.Cryptography.Pkcs >= 10.0.0"
@@ -4214,6 +4233,9 @@
           "projectReferences": {
             "C:\\D_Backup\\tests backend\\ShoolMangementCleanArchitecture\\SchoolProject.infrusturcture\\SchoolProject.infrusturcture.csproj": {
               "projectPath": "C:\\D_Backup\\tests backend\\ShoolMangementCleanArchitecture\\SchoolProject.infrusturcture\\SchoolProject.infrusturcture.csproj"
+            },
+            "C:\\D_Backup\\tests backend\\ShoolMangementCleanArchitecture\\SchoolProject.Service\\SchoolProject.Service.csproj": {
+              "projectPath": "C:\\D_Backup\\tests backend\\ShoolMangementCleanArchitecture\\SchoolProject.Service\\SchoolProject.Service.csproj"
             }
           }
         }

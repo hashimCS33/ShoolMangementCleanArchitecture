@@ -10,6 +10,7 @@
         "dependencies": {
           "Microsoft.EntityFrameworkCore.Design": "10.0.0",
           "Microsoft.OpenApi": "3.11.0",
+          "SchoolProject.Service": "1.0.0",
           "SchoolProject.infrusturcture": "1.0.0",
           "Swashbuckle.AspNetCore": "11.0.1"
         },
@@ -917,6 +918,17 @@
           }
         }
       },
+      "SchoolProject.Service/1.0.0": {
+        "dependencies": {
+          "SchoolProject.infrusturcture": "1.0.0"
+        },
+        "runtime": {
+          "SchoolProject.Service.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
       "ShoolProject.Data/1.0.0": {
         "runtime": {
           "ShoolProject.Data.dll": {
@@ -1326,6 +1338,11 @@
       "hashPath": "system.windows.extensions.9.0.0.nupkg.sha512"
     },
     "SchoolProject.infrusturcture/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "SchoolProject.Service/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

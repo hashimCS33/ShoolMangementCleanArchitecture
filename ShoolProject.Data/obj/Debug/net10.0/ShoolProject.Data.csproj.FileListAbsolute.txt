@@ -9,3 +9,4 @@ C:\D_Backup\tests backend\ShoolMangementCleanArchitecture\ShoolProject.Data\obj\
 C:\D_Backup\tests backend\ShoolMangementCleanArchitecture\ShoolProject.Data\obj\Debug\net10.0\refint\ShoolProject.Data.dll
 C:\D_Backup\tests backend\ShoolMangementCleanArchitecture\ShoolProject.Data\obj\Debug\net10.0\ShoolProject.Data.pdb
 C:\D_Backup\tests backend\ShoolMangementCleanArchitecture\ShoolProject.Data\obj\Debug\net10.0\ref\ShoolProject.Data.dll
+C:\D_Backup\tests backend\ShoolMangementCleanArchitecture\ShoolProject.Data\obj\Debug\net10.0\ShoolProject.Data.sourcelink.json

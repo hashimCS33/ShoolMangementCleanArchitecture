@@ -1,5 +1,9 @@
 using Microsoft.EntityFrameworkCore;
+using SchoolProject.infrusturcture;
+using SchoolProject.infrusturcture.Abstracts;
 using SchoolProject.infrusturcture.Data;
+using SchoolProject.infrusturcture.Repositories;
+using SchoolProject.Service;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -17,6 +21,11 @@ builder.Services.AddDbContext<ApplicationDBContext>(option =>
 {
     option.UseSqlServer(builder.Configuration.GetConnectionString("dbcontext"));
 });
+
+
+
+builder.Services.AddInfrusturctureDependencies();
+builder.Services.AddServiceDependencies();
 
 
 var app = builder.Build();
