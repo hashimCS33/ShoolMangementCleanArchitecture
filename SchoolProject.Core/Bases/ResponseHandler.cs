@@ -30,7 +30,7 @@ public class ResponseHandler
         {
             return new Response<T>() {
                 StatusCode = System.Net.HttpStatusCode.Unauthorized,
-                Succeeded = true,
+                Succeeded = false,
                 Message = "UnAuthorized"
             };
         }

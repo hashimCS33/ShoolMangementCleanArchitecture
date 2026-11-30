@@ -2,23 +2,26 @@ using System;
 using Microsoft.EntityFrameworkCore;
 using SchoolProject.infrusturcture.Abstracts;
 using SchoolProject.infrusturcture.Data;
+using SchoolProject.infrusturcture.InfrusturctureBases;
 using ShoolProject.Data.Entities;
 
 namespace SchoolProject.infrusturcture.Repositories;
 
-public class StudentRepositories : IStudentRepositories
+public class StudentRepositories : GenericRepositoryAsync<Student>,IStudentRepositories
 {
     #region 
+    private readonly DbSet<Student> _students;
     #endregion
-    private readonly ApplicationDBContext _dbContext;
-
-    public StudentRepositories(ApplicationDBContext dBContext)
+    
+    
+    // _dbContext.Students is shrocast bay student 
+    public StudentRepositories(ApplicationDBContext dBContext) : base(dBContext)
     {
-        _dbContext = dBContext;
+        _students = dBContext.Set<Student>();
     }
     public async Task<List<Student>> GetStudentsAsync()
     {
-        return await _dbContext.Students.Include(x => x.Departments).ToListAsync();
+        return await _students.Include(x => x.Departments).ToListAsync();
     }
 
     

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SchoolProject.infrusturcture")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+93311f20dbd59f7e9b576227f609c05cc3aea235")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+719f1ee08cda508991cfd232f7c6bfb780cff629")]
 [assembly: System.Reflection.AssemblyProductAttribute("SchoolProject.infrusturcture")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SchoolProject.infrusturcture")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
