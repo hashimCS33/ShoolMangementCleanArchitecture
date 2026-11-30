@@ -7,4 +7,6 @@ public interface IStudentService
 {
     public Task<List<Student>> GetStudentsAsync();
 
+    public Task<Student> GetStudentByIDAsync(int id);
+
 }

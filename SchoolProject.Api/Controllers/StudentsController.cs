@@ -1,6 +1,7 @@
 using MediatR;
 using Microsoft.AspNetCore.Mvc;
 using SchoolProject.Core.Features.Students.Queries.Handlers;
+using SchoolProject.Core.Features.Students.Queries.Models;
 using SchoolProject.Service.Abstracts;
 using ShoolProject.Data.Entities;
 
@@ -24,6 +25,15 @@ public sealed class StudentsController : ControllerBase
 
        return Ok(response);
     }
+    //http /fgfgd/3
+    [HttpGet("/Student/{id}")]
+     public async Task<IActionResult> GetByIdStudent([FromRoute] int id)
+    {
+       var response = await _mediator.Send(new GetStudentByIDQuery(id));
+
+       return Ok(response);
+    }
+
 
    
 }

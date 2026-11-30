@@ -8,7 +8,8 @@ public partial class StudentProfile
 {
     public void GetStudentListMapping()
     {
-         CreateMap<Student,GetSudentListResponse>().ForMember(dest => dest.DepartmentName,opt => opt.MapFrom(src => src.Departments.DName));
+         CreateMap<Student,GetSudentListResponse>()
+         .ForMember(dest => dest.DepartmentName,opt => opt.MapFrom(src => src.Departments.DName));
 
     }
 }

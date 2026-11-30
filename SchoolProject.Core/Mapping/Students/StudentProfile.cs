@@ -10,5 +10,6 @@ public partial class StudentProfile : Profile
     public StudentProfile()
     {
        GetStudentListMapping();
+       GetStudentByIDMapping();
     }
 }
