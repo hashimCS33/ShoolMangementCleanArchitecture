@@ -7,6 +7,7 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <PackageReference Include="MediatR" Version="15.0.0" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.0">
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
       <PrivateAssets>all</PrivateAssets>
@@ -16,6 +17,10 @@
     <PackageReference Include="System.Security.Cryptography.Pkcs" Version="10.0.0" />
     <ProjectReference Include="..\SchoolProject.infrusturcture\SchoolProject.infrusturcture.csproj" />
     <ProjectReference Include="..\SchoolProject.Service\SchoolProject.Service.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SchoolProject.Core\SchoolProject.Core.csproj" />
   </ItemGroup>
 
 </Project>

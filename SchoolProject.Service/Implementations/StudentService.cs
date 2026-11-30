@@ -1,10 +1,11 @@
-using SchoolProject.Service.Abstracts;
+using System;
 using SchoolProject.infrusturcture.Abstracts;
+using SchoolProject.Service.Abstracts;
 using ShoolProject.Data.Entities;
 
-namespace SchoolProject.Service.Services;
+namespace SchoolProject.Service.Implementations;
 
-public sealed class StudentService : IStudentService
+public class StudentService : IStudentService
 {
     private readonly IStudentRepositories _studentRepositories;
 
@@ -13,8 +14,10 @@ public sealed class StudentService : IStudentService
         _studentRepositories = studentRepositories;
     }
 
-    public Task<List<Student>> GetStudentsAsync()
+
+
+    public async Task<List<Student>> GetStudentsAsync()
     {
-        return _studentRepositories.GetStudentsAsync();
+       return await _studentRepositories.GetStudentsAsync();
     }
 }

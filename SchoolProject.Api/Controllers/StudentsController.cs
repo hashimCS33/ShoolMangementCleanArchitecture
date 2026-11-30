@@ -1,4 +1,6 @@
+using MediatR;
 using Microsoft.AspNetCore.Mvc;
+using SchoolProject.Core.Features.Students.Queries.Handlers;
 using SchoolProject.Service.Abstracts;
 using ShoolProject.Data.Entities;
 
@@ -8,18 +10,20 @@ namespace SchoolProject.Api.Controllers;
 [Route("api/[controller]")]
 public sealed class StudentsController : ControllerBase
 {
-    private readonly IStudentService _studentService;
+    private readonly IMediator _mediator;
 
-    public StudentsController(IStudentService studentService)
+    public StudentsController(IMediator mediator)
     {
-        _studentService = studentService;
+        _mediator =mediator;
     }
 
-    [HttpGet]
-    [ProducesResponseType(typeof(List<Student>), StatusCodes.Status200OK)]
-    public async Task<ActionResult<List<Student>>> GetStudentsAsync()
+    [HttpGet("/Student/List")]
+    public async Task<IActionResult> GetStudentList()
     {
-        var students = await _studentService.GetStudentsAsync();
-        return Ok(students);
+       var response = _mediator.Send(new GetSudentListQuery());
+
+       return Ok(response);
     }
+
+   
 }
