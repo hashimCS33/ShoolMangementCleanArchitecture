@@ -18,7 +18,7 @@ public class StudentRepositories : IStudentRepositories
     }
     public async Task<List<Student>> GetStudentsAsync()
     {
-        return await _dbContext.Students.ToListAsync();
+        return await _dbContext.Students.Include(x => x.Departments).ToListAsync();
     }
 
     

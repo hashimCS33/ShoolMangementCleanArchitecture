@@ -20,7 +20,7 @@ public sealed class StudentsController : ControllerBase
     [HttpGet("/Student/List")]
     public async Task<IActionResult> GetStudentList()
     {
-       var response = _mediator.Send(new GetSudentListQuery());
+       var response = await _mediator.Send(new GetSudentListQuery());
 
        return Ok(response);
     }

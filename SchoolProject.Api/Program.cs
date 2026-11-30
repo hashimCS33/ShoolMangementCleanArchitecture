@@ -1,4 +1,5 @@
 using Microsoft.EntityFrameworkCore;
+using SchoolProject.Core;
 using SchoolProject.infrusturcture;
 using SchoolProject.infrusturcture.Abstracts;
 using SchoolProject.infrusturcture.Data;
@@ -26,6 +27,7 @@ builder.Services.AddDbContext<ApplicationDBContext>(option =>
 
 builder.Services.AddInfrusturctureDependencies();
 builder.Services.AddServiceDependencies();
+builder.Services.AddCoreDependencies();
 
 
 var app = builder.Build();

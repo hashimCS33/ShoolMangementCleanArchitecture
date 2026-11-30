@@ -220,3 +220,7 @@ C:\D_Backup\tests backend\ShoolMangementCleanArchitecture\SchoolProject.Api\bin\
 C:\D_Backup\tests backend\ShoolMangementCleanArchitecture\SchoolProject.Api\bin\Debug\net10.0\SchoolProject.Service.dll
 C:\D_Backup\tests backend\ShoolMangementCleanArchitecture\SchoolProject.Api\bin\Debug\net10.0\SchoolProject.Service.pdb
 C:\D_Backup\tests backend\ShoolMangementCleanArchitecture\SchoolProject.Api\obj\Debug\net10.0\ShoolMangementCleanArchitecture.sourcelink.json
+C:\D_Backup\tests backend\ShoolMangementCleanArchitecture\SchoolProject.Api\bin\Debug\net10.0\MediatR.dll
+C:\D_Backup\tests backend\ShoolMangementCleanArchitecture\SchoolProject.Api\bin\Debug\net10.0\MediatR.Contracts.dll
+C:\D_Backup\tests backend\ShoolMangementCleanArchitecture\SchoolProject.Api\bin\Debug\net10.0\SchoolProject.Core.dll
+C:\D_Backup\tests backend\ShoolMangementCleanArchitecture\SchoolProject.Api\bin\Debug\net10.0\SchoolProject.Core.pdb
