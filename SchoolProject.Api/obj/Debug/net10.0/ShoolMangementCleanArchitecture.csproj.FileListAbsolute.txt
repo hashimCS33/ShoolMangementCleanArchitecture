@@ -224,3 +224,4 @@ C:\D_Backup\tests backend\ShoolMangementCleanArchitecture\SchoolProject.Api\bin\
 C:\D_Backup\tests backend\ShoolMangementCleanArchitecture\SchoolProject.Api\bin\Debug\net10.0\MediatR.Contracts.dll
 C:\D_Backup\tests backend\ShoolMangementCleanArchitecture\SchoolProject.Api\bin\Debug\net10.0\SchoolProject.Core.dll
 C:\D_Backup\tests backend\ShoolMangementCleanArchitecture\SchoolProject.Api\bin\Debug\net10.0\SchoolProject.Core.pdb
+C:\D_Backup\tests backend\ShoolMangementCleanArchitecture\SchoolProject.Api\bin\Debug\net10.0\AutoMapper.dll

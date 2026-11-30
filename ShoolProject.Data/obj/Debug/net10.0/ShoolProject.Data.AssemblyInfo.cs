@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ShoolProject.Data")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+81d5f3655adeae737ed26c9263aea4d39ea57c8b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+93311f20dbd59f7e9b576227f609c05cc3aea235")]
 [assembly: System.Reflection.AssemblyProductAttribute("ShoolProject.Data")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ShoolProject.Data")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
