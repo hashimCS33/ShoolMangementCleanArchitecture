@@ -15,6 +15,21 @@ public class StudentService : IStudentService
         _studentRepositories = studentRepositories;
     }
 
+    public  async Task<string> AddAsync(Student student)
+    {
+       // Cheack if the name is Exist or not
+
+       var studentResult =  _studentRepositories.GetTableNoTracking().Where(x => x.Name.Equals(student.Name)).FirstOrDefault();
+       if(studentResult != null) return "Exist"; 
+       //Added Student 
+    //    if(student.StudID != null)
+    //    student.StudID=null;
+           
+       await _studentRepositories.AddAsync(student);
+       return "Success";
+
+    }
+
     public async Task<Student> GetStudentByIDAsync(int id)
     {
      // var student = await _studentRepositories.GetByIdAsync(id);

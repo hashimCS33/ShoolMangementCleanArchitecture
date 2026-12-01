@@ -3,7 +3,6 @@ using AutoMapper;
 using MediatR;
 using Microsoft.Identity.Client;
 using SchoolProject.Core.Bases;
-using SchoolProject.Core.Features.Students.Models;
 using SchoolProject.Core.Features.Students.Queries.Models;
 using SchoolProject.Core.Features.Students.Queries.Results;
 using SchoolProject.Service.Abstracts;

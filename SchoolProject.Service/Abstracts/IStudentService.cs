@@ -9,4 +9,6 @@ public interface IStudentService
 
     public Task<Student> GetStudentByIDAsync(int id);
 
+    public Task<string> AddAsync(Student student);
+
 }

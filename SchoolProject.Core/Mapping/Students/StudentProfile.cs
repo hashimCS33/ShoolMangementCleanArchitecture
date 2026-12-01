@@ -11,5 +11,6 @@ public partial class StudentProfile : Profile
     {
        GetStudentListMapping();
        GetStudentByIDMapping();
+       AddStudnetCommandMapping();
     }
 }
