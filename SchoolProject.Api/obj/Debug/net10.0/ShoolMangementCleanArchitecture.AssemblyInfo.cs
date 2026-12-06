@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ShoolMangementCleanArchitecture")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1b18355dc6d14c82f0c2ee6d40754f5abea8ab55")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6a40487131840ed7ce4f1039a21fd99b698ed6ef")]
 [assembly: System.Reflection.AssemblyProductAttribute("ShoolMangementCleanArchitecture")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ShoolMangementCleanArchitecture")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

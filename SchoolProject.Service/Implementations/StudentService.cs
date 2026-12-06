@@ -19,8 +19,12 @@ public class StudentService : IStudentService
     {
        // Cheack if the name is Exist or not
 
-       var studentResult =  _studentRepositories.GetTableNoTracking().Where(x => x.Name.Equals(student.Name)).FirstOrDefault();
-       if(studentResult != null) return "Exist"; 
+         var isExist = await _studentRepositories
+        .GetTableNoTracking()
+        .AnyAsync(x => x.Name == student.Name);
+
+         if (isExist)
+        return "Exist";
        //Added Student 
     //    if(student.StudID != null)
     //    student.StudID=null;
