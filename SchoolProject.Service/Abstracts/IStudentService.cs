@@ -11,4 +11,6 @@ public interface IStudentService
 
     public Task<string> AddAsync(Student student);
 
+    public Task<bool> IsNameExistAsync(string name);
+
 }

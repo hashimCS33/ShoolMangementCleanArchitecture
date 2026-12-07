@@ -1,5 +1,6 @@
 using Microsoft.EntityFrameworkCore;
 using SchoolProject.Core;
+using SchoolProject.Core.MiddleWare;
 using SchoolProject.infrusturcture;
 using SchoolProject.infrusturcture.Abstracts;
 using SchoolProject.infrusturcture.Data;
@@ -40,6 +41,10 @@ if (app.Environment.IsDevelopment())
 }
 
 app.UseHttpsRedirection();
+
+
+app.UseMiddleware<ErrorHandlerMiddleware>();
+
 
 app.MapControllers();
 

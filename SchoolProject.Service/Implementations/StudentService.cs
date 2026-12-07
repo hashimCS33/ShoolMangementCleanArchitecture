@@ -49,4 +49,13 @@ public class StudentService : IStudentService
     {
       return await _studentRepositories.GetStudentsAsync();
     }
+
+    public async Task<bool> IsNameExistAsync(string name)
+    {
+        var studentResult = _studentRepositories.GetTableNoTracking().Where(x => x.Name.Equals(name)).FirstOrDefault();
+        if(studentResult == null) return false;
+        return true;
+        
+        
+    }
 }
